@@ -1,0 +1,13 @@
+ultralytics==8.4.21
+onnxruntime==1.16.3
+opencv-python==4.8.0.76
+numpy==1.24.3
+RPi.GPIO==0.7.1
+adafruit-circuitpython-dht==3.7.8
+spidev==3.6
+requests==2.31.0
+pillow==10.0.0
+roboflow==1.1.9
+torch==2.0.1
+torchvision==0.15.2
+pyyaml==6.0
